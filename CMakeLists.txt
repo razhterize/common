@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.28 FATAL_ERROR)
+
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+project(razh_common LANGUAGES CXX)
